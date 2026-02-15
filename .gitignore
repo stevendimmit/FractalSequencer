@@ -1,0 +1,9 @@
+build/
+Builds/
+Debug/
+Release/
+*.a
+*.o
+*.dylib
+*.app
+.DS_Store
